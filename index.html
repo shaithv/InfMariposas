@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <title>INFORMACION DE MARIPOSAS</title>
+    <link rel="stylesheet" href="estilo.css">
+  </head>
+  <body>
+    <main id="tarjeta">
+      <!-- Solo la imagen visible -->
+      <div class="mariposa-item">
+        <img src="img maroposa.jpeg" alt="Imagen mariposa" id="img-mariposa" onclick="mostrarReceta('info-mariposa')">
+      </div>
+
+<!-- Tarjeta (información completa, oculta al inicio) -->
+      <div id="info-mariposa" class="info-mariposa">
+        <div class="mariposa-contenido">
+          <h1>Mariposas</h1>
+
+          <h3>Información General:</h3>
+          <p>
+            Las mariposas son insectos del orden Lepidoptera. 
+            Se caracterizan por sus alas escamosas y colores brillantes. 
+            Pasan por un proceso de metamorfosis: huevo, larva (oruga), pupa 
+            (crisálida) y adulto (mariposa). Se alimentan principalmente de néctar de flores
+
+          </p>
+
+          <h3>Ciclo de vida:</h3>
+          <ul>
+            <li>Huevo: La primera fase del ciclo vital. </li>
+            <li>Oruga: Emerge del huevo. Se caracteriza por su aparato bucal masticador, del que se alimentan de plantas. </li>
+            <li>Pupa (crisálida): Etapa de transformación y desarrollo. </li>
+            <li>Adulto (imago): La mariposa emerge de la pupa. Esta fase está dedicada a la reproducción y se alimenta de néctar y otros fluidos. </li>
+          </ul>
+
+          <h3>CURIOSIDAD:</h3>
+          <p>
+            Sentidos: Tienen cinco sentidos bien desarrollados. 
+            Su gusto en las patas es 200 veces más sensible que el humano
+          </p>
+
+          <div class="mariposa-imagen">
+            <img src="img maroposa.jpeg" alt="Mariposa">
+          </div>
+
+          <button class="boton-cerrar" onclick="cerrarReceta('info-mariposa')">Cerrar</button>
+        </div>
+      </div>
+    </main>
+
+    <script src="java.js"></script>
+  </body>
+</html>
